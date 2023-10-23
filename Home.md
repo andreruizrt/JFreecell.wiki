@@ -1,4 +1,4 @@
 # Documentation
 
 - [English](en)
-- [Portuguese](pt)
+- [Portuguese](Documentação)
