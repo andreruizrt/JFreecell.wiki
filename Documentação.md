@@ -40,6 +40,7 @@ Após iniciar o JFreecell, você será apresentado à interface do jogo. Aqui es
 
 - Java
 - Maven
+- Biblioteca `trident-7.2.1-swing`
 
 ## Linguagens suportadas
 
