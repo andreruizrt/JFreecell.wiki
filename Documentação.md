@@ -1,4 +1,4 @@
-Codigo original disponivel em [JFreecell](https://sourceforge.net/p/jfreecell/source/ci/master/tree)
+Código original disponível em [JFreecell](https://sourceforge.net/p/jfreecell/source/ci/master/tree)
 
 ## Visão Geral
 
@@ -23,7 +23,7 @@ O principal objetivo do projeto JFreecell é criar uma implementação do jogo F
 
 - Baixe o código-fonte.
 - Descompacte os arquivos, se necessário.
-- Abra em sua IDE de preferencia.
+- Abra em sua IDE de preferência.
 - Compile o projeto
 - Execute o jogo usando sua IDE ou via linha de comando.
 
@@ -32,7 +32,7 @@ O principal objetivo do projeto JFreecell é criar uma implementação do jogo F
 Após iniciar o JFreecell, você será apresentado à interface do jogo. Aqui estão algumas ações comuns:
 
 - Iniciar um Novo Jogo: Selecione "Novo Jogo" no menu ou clique no botão correspondente.
-- Movimentar Cartas: Clique e arraste as cartas usando o mouse para movê-las entre as células de fundação e as colunas.
+- Movimentar cartas: Clique e arraste as cartas usando o mouse para movê-las entre as células de fundação e as colunas.
 - Desfazer e Refazer: Use os comandos "Desfazer" e "Refazer" no menu ou atalhos de teclado.
 - Estatísticas e Opções: Explore as opções de menu para personalizar o jogo e visualizar estatísticas.
 
