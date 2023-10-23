@@ -1,0 +1,47 @@
+Codigo original disponivel em [JFreecell](https://sourceforge.net/p/jfreecell/source/ci/master/tree)
+
+## Visão Geral
+
+O JFreecell é um projeto de software de código aberto que implementa o jogo de paciência Freecell. O objetivo deste documento é fornecer uma visão geral do projeto, seus objetivos, estrutura e como usá-lo.
+
+## Objetivos
+
+O principal objetivo do projeto JFreecell é criar uma implementação do jogo Freecell em Java, oferecendo uma interface gráfica amigável para os jogadores desfrutarem do jogo. Alguns objetivos adicionais incluem:
+
+- Fornecer funcionalidades avançadas, como estatísticas, dicas e suporte a diferentes variações do jogo.
+- Manter o código aberto para permitir a colaboração da comunidade de desenvolvedores.
+- Oferecer uma experiência de jogo agradável e intuitiva.
+
+## Requisitos do Sistema
+
+- Sistema operacional compatível com Java (por exemplo, Windows, Linux, macOS)
+- Máquina virtual Java (JVM)
+- Espaço em disco para o jogo e seus recursos
+
+## Instalação e Execução
+
+- Baixe o código-fonte.
+- Descompacte os arquivos, se necessário.
+- Abra em sua IDE de preferencia.
+- Compile o projeto
+- Execute o jogo usando sua IDE ou via linha de comando.
+
+## Uso
+
+Após iniciar o JFreecell, você será apresentado à interface do jogo. Aqui estão algumas ações comuns:
+
+- Iniciar um Novo Jogo: Selecione "Novo Jogo" no menu ou clique no botão correspondente.
+- Movimentar Cartas: Clique e arraste as cartas usando o mouse para movê-las entre as células de fundação e as colunas.
+- Desfazer e Refazer: Use os comandos "Desfazer" e "Refazer" no menu ou atalhos de teclado.
+- Estatísticas e Opções: Explore as opções de menu para personalizar o jogo e visualizar estatísticas.
+
+## Imagens
+
+## Contribuições
+
+O projeto JFreecell é de código aberto, e encorajamos as contribuições da comunidade. Se você deseja colaborar, siga estas etapas:
+
+- Faça um fork do repositório.
+- Clone o repositório para a sua máquina local.
+- Implemente as melhorias ou correções desejadas.
+- Envie um pull request para o repositório principal.
