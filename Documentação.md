@@ -36,6 +36,15 @@ Após iniciar o JFreecell, você será apresentado à interface do jogo. Aqui es
 - Desfazer e Refazer: Use os comandos "Desfazer" e "Refazer" no menu ou atalhos de teclado.
 - Estatísticas e Opções: Explore as opções de menu para personalizar o jogo e visualizar estatísticas.
 
+## Tecnologias usadas no desenvolvimento
+
+- Java
+- Maven
+
+## Linguagens suportadas
+
+Atualmente o jogo so esta disponivel em ingles
+
 ## Imagens
 
 ## Contribuições
