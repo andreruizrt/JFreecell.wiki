@@ -16,6 +16,7 @@ O principal objetivo do projeto JFreecell é criar uma implementação do jogo F
 
 - Sistema operacional compatível com Java (por exemplo, Windows, Linux, macOS)
 - Máquina virtual Java (JVM)
+  - Recomenda-se o uso da versão java 8
 - Espaço em disco para o jogo e seus recursos
 
 ## Instalação e Execução
