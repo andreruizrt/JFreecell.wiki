@@ -49,16 +49,16 @@ Após iniciar o JFreecell, você será apresentado à interface do jogo. Aqui es
 
 ## Imagens
 
-- Tela principal
+- Tela principal<br>
 ![image](https://github.com/kielsonzinn/JFreecell/assets/23380065/9b8ecc3e-c91e-4d1d-88be-3dcbd7dcc750)<br>
 
-- Ajuda
+- Ajuda<br>
 ![image](https://github.com/kielsonzinn/JFreecell/assets/23380065/0541927b-9807-4091-86e9-00b404db495a)<br>
 
-- Sobre
+- Sobre<br>
 ![image](https://github.com/kielsonzinn/JFreecell/assets/23380065/06fac6b6-353f-4918-8b9d-72ce5e3f5dca)<br>
 
-- Selecionar jogo
+- Selecionar jogo<br>
 ![image](https://github.com/kielsonzinn/JFreecell/assets/23380065/c0a003b9-f087-4bd4-9d0f-3e6e2c5ff4c9)
 
 ## Contribuições
