@@ -36,6 +36,18 @@ Após iniciar o JFreecell, você será apresentado à interface do jogo. Aqui es
 - Desfazer e Refazer: Use os comandos "Desfazer" e "Refazer" no menu ou atalhos de teclado.
 - Estatísticas e Opções: Explore as opções de menu para personalizar o jogo e visualizar estatísticas.
 
+## Atalhos dentro do jogo
+
+- F2: Novo jogo
+- F3: Selecionar jogo
+- Ctrl + R: Reiniciar jogo
+- Ctrl + Z: Desfazer
+- H: Dica
+- F4: Estatísticas
+- F5: Options
+- Alt + X: Sair
+- F1: Ajuda 
+
 ## Tecnologias usadas no desenvolvimento
 
 - Java
