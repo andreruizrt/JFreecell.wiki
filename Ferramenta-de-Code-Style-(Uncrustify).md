@@ -12,7 +12,8 @@ Versões do Tutorial:
 A ferramenta que é utilizada para code-style é o Uncrustify. Esse tutorial vai utilizar de base a versão 0.77.1
 Para que a ferramenta funcione é necessário um arquivo de configuração com os padrões. 
 O arquivo uncrustify.cfg deve ser configurado a IDE para que ao acionar a identação de código os padrões sejam carregados. Esse arquivo está localizado na raíz do projeto.
-[Arquivo de configuração](https://github.com/kielsonzinn/JFreecell/blob/main/uncrustify.cfg)
+
+**[Arquivo de configuração](https://github.com/kielsonzinn/JFreecell/blob/main/uncrustify.cfg)**
 
 Para utilizar a ferramenta em distribuições baseadas em Debian, como o Ubuntu (Linux), deve ser feita a instalação por meio do gerenciador de pacotes com o comando abaixo:
 
@@ -25,6 +26,7 @@ Esse manual vai exemplificar como configurar a ferramenta na IDE IntelliJ em ing
 Vá em Settings > Tools > Uncrustify
 
 Em Executable adicione o caminho para a ferramenta:
+
 ![bin_path_uncrustify](https://github.com/andreruizrt/JFreecell/assets/36556771/e77322df-234e-413e-a4b9-800b67dc37c6)
 
 No Configuration file:
